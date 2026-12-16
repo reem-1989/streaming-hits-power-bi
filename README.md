@@ -39,6 +39,8 @@ No. There is almost no link between marketing budget and rating. The title with 
 
 Bigger budgets do go with more views. The median is 3.11 million views for budgets up to $1 million, and 7.83 million for budgets above $8 million.
 
+I also added three slicers, so you can filter the whole report by release year, content type, and whether the title is based on a book.
+
 ## Key numbers
 
 | Measure | Value |
