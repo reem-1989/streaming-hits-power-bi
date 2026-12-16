@@ -4,7 +4,6 @@ A one-page Power BI report that explores what goes with success in a synthetic d
 
 **Dataset:** [What Makes a Netflix Show a Hit? 6,000 Titles](https://www.kaggle.com/datasets/vedauv/what-makes-a-netflix-show-a-hit-6000-titles) by Ved on Kaggle (CC0: Public Domain)
 
-![Power BI report: What Makes a Streaming Hit?](dashboard.png)
 
 ## Main finding
 
